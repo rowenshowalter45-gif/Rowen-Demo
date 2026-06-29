@@ -3,6 +3,7 @@ import AboutPageComponent from './components/about-page-component.js';
 import NavbarComponent from './components/navbar-component.js';
 import CollectionPageComponent from './components/collection-page-component.js';
 import ItemDetailPageComponent from './components/item-detail-page-component.js';
+import MonsterHelper from './components/monster-helper.js';
 
 const routes = [
   {
@@ -84,6 +85,7 @@ const app = Vue.createApp({
 });
 
 app.component('navbar-component', NavbarComponent);
+app.component('monster-helper', MonsterHelper);
 
 app.use(router);
 app.mount('#app');

@@ -14,7 +14,7 @@ export default {
         <span class="badge text-bg-light border">{{ itemsStore.items.length }} shown</span>
       </div>
 
-      <p class="text-muted">Browse a simple dataset loaded from a CSV file.</p>
+      <p class="text-muted">Browse your cozy game shelf, one glowing card at a time.</p>
 
       <div v-if="itemsStore.isLoading" class="alert alert-secondary" role="status">
         Loading items...
@@ -55,7 +55,7 @@ export default {
               <p class="small mb-3"><strong>Location:</strong> {{ item.location || 'N/A' }}</p>
 
               <div class="d-grid">
-                <router-link :to="'/items/' + item.id" class="btn btn-outline-secondary btn-sm">
+                <router-link :to="'/items/' + item.id" class="btn btn-primary btn-sm">
                   View details
                 </router-link>
               </div>
