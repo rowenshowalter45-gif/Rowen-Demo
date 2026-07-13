@@ -10,11 +10,11 @@ export default {
   template: /* html */ `
     <section class="container py-4">
       <div class="d-flex justify-content-between align-items-center mb-3">
-        <h1 class="h3 mb-0">Collection</h1>
+        <h1 class="h3 mb-0">Neon Arcade Collection</h1>
         <span class="badge text-bg-light border">{{ itemsStore.items.length }} shown</span>
       </div>
 
-      <p class="text-muted">Browse your cozy game shelf, one glowing card at a time.</p>
+      <p class="text-muted">Browse the glowing city blocks of this arcade, one futuristic card at a time.</p>
 
       <div v-if="itemsStore.isLoading" class="alert alert-secondary" role="status">
         Loading items...
@@ -30,16 +30,22 @@ export default {
 
       <div v-else class="row g-3">
         <div class="col-12 col-md-6 col-lg-4" v-for="item in itemsStore.items" :key="item.id">
-          <article class="card h-100 shadow-sm border-0">
-            <img
-              v-if="item.imageUrl"
-              :src="item.imageUrl"
-              :alt="item.name"
-              class="card-img-top collection-card-image object-fit-cover" />
-            <div
-              v-else
-              class="collection-card-image d-flex align-items-center justify-content-center bg-light text-muted">
-              No image available
+          <article :class="['door-card h-100 shadow-sm border-0', item.id === 'valorant-shooter' ? 'valorant-card' : '']">
+            <div class="door-frame">
+              <div class="door-panel door-left"></div>
+              <div class="door-panel door-right"></div>
+              <div class="door-label">OPEN</div>
+              <div class="door-handle"></div>
+              <img
+                v-if="item.imageUrl"
+                :src="item.imageUrl"
+                :alt="item.name"
+                class="door-image collection-card-image object-fit-cover" />
+              <div
+                v-else
+                class="door-image d-flex align-items-center justify-content-center bg-light text-muted">
+                No image available
+              </div>
             </div>
 
             <div class="card-body d-flex flex-column">
@@ -56,7 +62,7 @@ export default {
 
               <div class="d-grid">
                 <router-link :to="'/items/' + item.id" class="btn btn-primary btn-sm">
-                  View details
+                  Open door
                 </router-link>
               </div>
             </div>

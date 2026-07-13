@@ -2,8 +2,9 @@ id,name,description,category,image_url,location
 rowen-racer,Rowen Racer,"A friendly top-down racer with simple controls — perfect for kids.",Racing,https://picsum.photos/seed/rowen-racer/800/600,Web (play online)
 pixel-puzzle,Pixel Puzzle,"A calm, short puzzle game with colorful blocks and gentle music.",Puzzle,https://picsum.photos/seed/pixel-puzzle/800/600,itch.io
 castle-arts,Castle Arts,"A creativity-focused sandbox where players decorate a tiny castle.",Creative,https://picsum.photos/seed/castle-arts/800/600,Direct download
-space-forge,Space Forge,"A single-player arcade shooter with easy difficulty and big fonts.",Arcade,https://picsum.photos/seed/space-forge/800/600,Steam (Free)
-forest-run,Forest Run,"An endless runner with simple one-button jumps and calm visuals.",Platformer,https://picsum.photos/seed/forest-run/800/600,Web (play online)
+fortnite-battle,Fortnite,"Fortnite is a highly popular free-to-play online multiplayer battle royale game developed by Epic Games and released in 2017. <a href='https://www.epicgames.com' target='_blank' rel='noopener noreferrer'>Visit Epic Games</a>",Battle Royale,./assets/fortnite.jpg,Free-to-play
+valorant-shooter,Valorant,"Valorant is a team work based game",FPS,./assets/Valorant.webp,Free-to-play
+genshin-impact,Genshin Impact,"Genshin Impact is an open-world RPG with beautiful exploration, elemental powers, and a large fantasy world. <a href='https://www.epicgames.com' target='_blank' rel='noopener noreferrer'>Visit Epic Games</a>",RPG,./assets/genshin.jpeg,Free-to-play
 mirror-maze,Mirror Maze,"A short maze puzzle that helps with spatial reasoning and focus.",Puzzle,https://picsum.photos/seed/mirror-maze/800/600,itch.io
 coop-crafts,Co-op Crafts,"A gentle cooperative game for siblings to build patterns together.",Co-op,https://picsum.photos/seed/coop-crafts/800/600,Web (play online)
 tiny-tycoon,Tiny Tycoon,"A bite-sized management game with simple tasks and friendly UI.",Simulation,https://picsum.photos/seed/tiny-tycoon/800/600,Direct download

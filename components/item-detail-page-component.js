@@ -29,7 +29,7 @@ export default {
         Item not found.
       </div>
 
-      <article v-else class="card shadow-sm border-0 overflow-hidden">
+      <article v-else class="card shadow-sm border-0 overflow-hidden cyber-detail-card">
         <img
           v-if="selectedItem.imageUrl"
           :src="selectedItem.imageUrl"
@@ -47,7 +47,7 @@ export default {
             <span class="badge text-bg-primary">{{ selectedItem.category || 'General' }}</span>
           </div>
 
-          <p class="lead mb-3">{{ selectedItem.description || 'No description available.' }}</p>
+          <p class="lead mb-3" v-html="selectedItem.description || 'No description available.'"></p>
           <p class="mb-0"><strong>Location:</strong> {{ selectedItem.location || 'N/A' }}</p>
           <p class="text-muted mt-2 mb-0"><strong>Item ID:</strong> {{ selectedItem.id }}</p>
         </div>
