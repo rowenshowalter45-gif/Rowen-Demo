@@ -961,9 +961,9 @@ h1,h2,h3,.card-title,
   transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
 }
 .card:hover{
-  transform: translateY(-6px) scale(1.01);
-  box-shadow: 0 18px 34px rgba(2,6,23,0.38);
-  border-color: rgba(45,212,191,0.28) !important;
+  transform: none;
+  box-shadow: 0 14px 32px rgba(2,6,23,0.3), inset 0 0 18px rgba(0, 245, 255, 0.06);
+  border-color: rgba(0, 245, 255, 0.16) !important;
 }
 .card .card-body{
   padding: 1.2rem !important;
@@ -997,9 +997,9 @@ h1,h2,h3,.card-title,
 
 /* subtle hover for cards */
 .card.h-100:hover{
-  transform: translateY(-4px);
-  transition: transform 160ms ease-in-out;
-  box-shadow: 0 14px 30px rgba(2,6,23,0.45);
+  transform: none;
+  transition: none;
+  box-shadow: 0 14px 32px rgba(2,6,23,0.3), inset 0 0 18px rgba(0, 245, 255, 0.06);
 }
 
 .hero{
@@ -1012,7 +1012,7 @@ h1,h2,h3,.card-title,
   box-shadow: 0 0 0 1px rgba(255,255,255,0.04), 0 18px 46px rgba(2,6,23,0.36), inset 0 0 32px rgba(0, 245, 255, 0.08);
   position: relative;
   overflow: hidden;
-  animation: fadeUp 700ms cubic-bezier(.2,.8,.2,1) both;
+  animation: none;
   clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 18px 100%, 0 calc(100% - 18px));
 }
 
@@ -1048,7 +1048,7 @@ h1,h2,h3,.card-title,
 .hero-title {
   color: #8dfcfd;
   text-shadow: 0 0 18px rgba(45, 212, 191, 0.35), 0 0 30px rgba(255, 46, 159, 0.18), 0 0 48px rgba(255, 255, 255, 0.12);
-  animation: neonFlicker 4s ease-in-out infinite alternate;
+  animation: none;
 }
 
 .hero-prompt {
@@ -1056,7 +1056,7 @@ h1,h2,h3,.card-title,
   font-size: 1.05rem;
   max-width: 680px;
   text-shadow: 0 0 10px rgba(45, 212, 191, 0.22);
-  animation: pulseGlow 5s ease-in-out infinite alternate;
+  animation: none;
 }
 
 .home-glow-btn {
@@ -1193,14 +1193,14 @@ h1,h2,h3,.card-title,
   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.34);
   border-radius: 24px 24px 16px 16px;
   overflow: hidden;
-  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease, background 0.25s ease;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
 }
 
 .pull-up-menu[open] {
   background: rgba(8, 14, 26, 0.98);
   border-color: rgba(0, 245, 255, 0.28);
   box-shadow: 0 24px 58px rgba(0, 0, 0, 0.42);
-  transform: translateY(-2px);
+  transform: none;
 }
 
 .pull-up-menu summary {
@@ -1216,11 +1216,11 @@ h1,h2,h3,.card-title,
   border-bottom: 1px solid rgba(0, 245, 255, 0.14);
   position: relative;
   overflow: hidden;
-  transition: background 0.25s ease, transform 0.25s ease;
+  transition: background 0.25s ease;
 }
 
 .pull-up-menu summary:hover {
-  transform: translateY(-1px);
+  transform: none;
 }
 
 .pull-up-menu summary::after {
@@ -1261,8 +1261,8 @@ h1,h2,h3,.card-title,
   padding: 0 1.3rem 1.8rem;
   max-height: 0;
   opacity: 0;
-  transform: translateY(-10px);
-  transition: max-height 0.35s ease, opacity 0.35s ease, transform 0.35s ease, padding 0.25s ease;
+  transform: none;
+  transition: none;
   overflow: hidden;
 }
 
@@ -1270,7 +1270,7 @@ h1,h2,h3,.card-title,
   padding: 1.5rem 1.3rem 1.8rem;
   max-height: 1200px;
   opacity: 1;
-  transform: translateY(0);
+  transform: none;
 }
 
 .hero-actions .btn {
@@ -1339,9 +1339,8 @@ h1,h2,h3,.card-title,
 
 .hero,
 .tech-room,
-.navbar-custom,
-.card{
-  animation: neonPulse 8s ease-in-out infinite alternate;
+.navbar-custom {
+  animation: none;
 }
 
 .text-muted{

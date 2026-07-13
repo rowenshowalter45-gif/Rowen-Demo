@@ -5,7 +5,6 @@ import CollectionPageComponent from './components/collection-page-component.js';
 import ItemDetailPageComponent from './components/item-detail-page-component.js';
 import GamePageComponent from './components/game-page-component.js';
 import CityPageComponent from './components/city-page-component.js';
-import OfficerBotComponent from './components/officer-bot-component.js';
 import MonsterHelper from './components/monster-helper.js';
 import AudioController from './components/audio-controller.js';
 
@@ -112,7 +111,6 @@ const app = Vue.createApp({
 
 app.component('navbar-component', NavbarComponent);
 app.component('city-page-component', CityPageComponent);
-app.component('officer-bot-component', OfficerBotComponent);
 app.component('monster-helper', MonsterHelper);
 app.component('audio-controller', AudioController);
 
